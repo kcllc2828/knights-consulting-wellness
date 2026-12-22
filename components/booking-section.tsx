@@ -35,7 +35,7 @@ export default function BookingSection({ closingHeadline }: { closingHeadline: s
         </h2>
 
         <p className="mx-auto mt-3 max-w-xl text-gray-600">
-          Pick your service and find a time that works for you — powered securely by Vagaro, our real-time booking partner.
+          Choose your service and select an appointment time that works for you through our secure Vagaro booking system.
         </p>
 
         <div className="mx-auto mt-8 w-full max-w-5xl overflow-hidden rounded-2xl bg-white p-4 shadow-sm">

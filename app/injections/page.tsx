@@ -13,7 +13,7 @@ const injections = [
   ['Boost (B12, B Complex, Glutathione)', '—', '$60'],
   ['Calcium Gluconate', '100 mg/ml', '$25'],
   ['Compazine', '10 mg/2 ml', '$35'],
-  ['CoQ10 (Coenzyme 10)', '20 mg/ml', '$40'],
+  ['CoQ10 (Coenzyme Q10)', '20 mg/ml', '$40'],
   ['Dexamethasone', '4 mg/ml', '$50'],
   ['Dexpanthenol', '250 mg/ml', '$25'],
   ['Diphenhydramine', '50 mg/ml', '$25'],

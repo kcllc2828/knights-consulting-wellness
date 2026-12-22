@@ -68,17 +68,7 @@ export default function BookingSection({ closingHeadline }: { closingHeadline: s
               {'.vagaro a { font-size: 14px; color: #AAA; text-decoration: none; }'}
             </style>
 
-            <a href="https://www.vagaro.com/pro/">Powered by Vagaro</a>{' '}
-            <a href="https://www.vagaro.com/pro/salon-software">
-              Salon Software
-            </a>,{' '}
-            <a href="https://www.vagaro.com/pro/spa-software">
-              Spa Software
-            </a>{' '}
-            &{' '}
-            <a href="https://www.vagaro.com/pro/fitness-software">
-              Fitness Software
-            </a>
+
           </div>
         </div>
       </section>
